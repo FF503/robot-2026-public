@@ -1,0 +1,93 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 5.942033333333334,
+        "y": 4.1257
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.41338888888889,
+        "y": 4.1559333333333335
+      },
+      "isLocked": false,
+      "linkedName": "Outpost Far 5 Far"
+    },
+    {
+      "anchor": {
+        "x": 7.4537,
+        "y": 3.369866666666667
+      },
+      "prevControl": {
+        "x": 7.430920023148148,
+        "y": 4.1470759114583355
+      },
+      "nextControl": {
+        "x": 7.4679335497322406,
+        "y": 2.884245170646597
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.019033333333335,
+        "y": 2.712
+      },
+      "prevControl": {
+        "x": 7.443622222222222,
+        "y": 2.8155888888888887
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Outpost Far 2"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.03630363036304031,
+      "rotationDegrees": -0.1
+    },
+    {
+      "waypointRelativePos": 1.851485148514855,
+      "rotationDegrees": 180.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 0.4440147425249171,
+      "maxWaypointRelativePos": 1.708549626245847,
+      "constraints": {
+        "maxVelocity": 2.0,
+        "maxAcceleration": 2.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 2.0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "Outpost",
+  "idealStartingState": {
+    "velocity": 1.5,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

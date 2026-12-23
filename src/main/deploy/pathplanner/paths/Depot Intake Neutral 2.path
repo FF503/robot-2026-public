@@ -1,0 +1,98 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+<<<<<<<< HEAD:src/main/deploy/pathplanner/paths/Depot Intake Neutral 2.path
+        "x": 5.937104143415179,
+========
+        "x": 3.306904002222522,
+>>>>>>>> main:src/main/deploy/pathplanner/paths/Depot Trench To Depot.path
+        "y": 7.341987178407867
+      },
+      "prevControl": null,
+      "nextControl": {
+<<<<<<<< HEAD:src/main/deploy/pathplanner/paths/Depot Intake Neutral 2.path
+        "x": 5.830009910300927,
+        "y": 2.87972974537037
+      },
+      "isLocked": false,
+      "linkedName": "depotIntake2"
+    },
+    {
+      "anchor": {
+        "x": 5.8240393518518525,
+        "y": 2.8931799045138895
+      },
+      "prevControl": {
+        "x": 5.94253197337963,
+        "y": 7.3333726851851875
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "neutralIntake2"
+========
+        "x": 2.6752194543297754,
+        "y": 6.030830367734283
+      },
+      "isLocked": false,
+      "linkedName": "depotNeutralExit"
+    },
+    {
+      "anchor": {
+        "x": 0.5018623962040341,
+        "y": 5.966376111260777
+      },
+      "prevControl": {
+        "x": 2.566482662660153,
+        "y": 5.923238434163701
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "depot"
+>>>>>>>> main:src/main/deploy/pathplanner/paths/Depot Trench To Depot.path
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Intake",
+<<<<<<<< HEAD:src/main/deploy/pathplanner/paths/Depot Intake Neutral 2.path
+      "waypointRelativePos": 0,
+========
+      "waypointRelativePos": 0.19333990863787376,
+>>>>>>>> main:src/main/deploy/pathplanner/paths/Depot Trench To Depot.path
+      "endWaypointRelativePos": 1.0,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 3.5,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+<<<<<<<< HEAD:src/main/deploy/pathplanner/paths/Depot Intake Neutral 2.path
+    "rotation": -95.1215754524335
+========
+    "rotation": 179.78269810340137
+>>>>>>>> main:src/main/deploy/pathplanner/paths/Depot Trench To Depot.path
+  },
+  "reversed": false,
+  "folder": "Depot",
+  "idealStartingState": {
+    "velocity": 0,
+<<<<<<<< HEAD:src/main/deploy/pathplanner/paths/Depot Intake Neutral 2.path
+    "rotation": -89.88413407197145
+========
+    "rotation": -90.87068949843434
+>>>>>>>> main:src/main/deploy/pathplanner/paths/Depot Trench To Depot.path
+  },
+  "useDefaultConstraints": true
+}

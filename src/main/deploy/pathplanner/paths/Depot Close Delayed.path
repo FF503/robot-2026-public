@@ -1,0 +1,93 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.1833214709371305,
+        "y": 6.945361803084223
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.613689205219455,
+        "y": 6.289051008303677
+      },
+      "isLocked": false,
+      "linkedName": "Depot Close Angle 1"
+    },
+    {
+      "anchor": {
+        "x": 7.742799525504152,
+        "y": 4.944151838671412
+      },
+      "prevControl": {
+        "x": 7.983679002911637,
+        "y": 4.877240872724887
+      },
+      "nextControl": {
+        "x": 7.501920048096667,
+        "y": 5.0110628046179375
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.429572953736656,
+        "y": 7.580154211150653
+      },
+      "prevControl": {
+        "x": 7.2371174377224206,
+        "y": 7.504839857651245
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Depot Far Delayed 2"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.5079928952042609,
+      "rotationDegrees": -76.51197779747105
+    },
+    {
+      "waypointRelativePos": 1.5137385512073296,
+      "rotationDegrees": -63.02824002391311
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 0.0,
+      "maxWaypointRelativePos": 2.0,
+      "constraints": {
+        "maxVelocity": 2.0,
+        "maxAcceleration": 2.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 2.0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "Depot",
+  "idealStartingState": {
+    "velocity": 2.8,
+    "rotation": -70.01689347809993
+  },
+  "useDefaultConstraints": true
+}

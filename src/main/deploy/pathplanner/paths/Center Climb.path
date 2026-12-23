@@ -1,0 +1,90 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+<<<<<<<< HEAD:src/main/deploy/pathplanner/paths/Depot To Climb.path
+        "x": 0.5018623962040341,
+        "y": 5.966376111260777
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.7977948450186894,
+        "y": 5.9088792261584056
+      },
+      "isLocked": false,
+      "linkedName": "depot"
+    },
+    {
+      "anchor": {
+        "x": 1.7620474558863153,
+        "y": 4.073483970905173
+      },
+      "prevControl": {
+        "x": 2.40367604222791,
+        "y": 5.920981824151402
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "depotClimb"
+========
+        "x": 3.4905427919585135,
+        "y": 4.034045536435884
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.084923390355604,
+        "y": 4.035992642106681
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.6734732371363155,
+        "y": 4.034045536435884
+      },
+      "prevControl": {
+        "x": 2.2106835095635784,
+        "y": 4.033969179350755
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+>>>>>>>> main:src/main/deploy/pathplanner/paths/Center Climb.path
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 3.5,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+<<<<<<<< HEAD:src/main/deploy/pathplanner/paths/Depot To Climb.path
+    "rotation": -89.1061378562192
+  },
+  "reversed": false,
+  "folder": "Depot",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 179.78269810340137
+========
+    "rotation": -90.19128069641584
+  },
+  "reversed": false,
+  "folder": "Center",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -90.0
+>>>>>>>> main:src/main/deploy/pathplanner/paths/Center Climb.path
+  },
+  "useDefaultConstraints": true
+}

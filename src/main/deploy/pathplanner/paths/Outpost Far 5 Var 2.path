@@ -1,0 +1,75 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 6.677639383155398,
+        "y": 1.070842230130487
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 6.738083827599842,
+        "y": 3.831086674574931
+      },
+      "isLocked": false,
+      "linkedName": "Outpost Far 4"
+    },
+    {
+      "anchor": {
+        "x": 6.667633333333333,
+        "y": 3.2187
+      },
+      "prevControl": {
+        "x": 7.133394374134391,
+        "y": 3.2198600894489227
+      },
+      "nextControl": {
+        "x": 6.106075168050612,
+        "y": 3.2173013048635832
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.019033333333335,
+        "y": 2.712
+      },
+      "prevControl": {
+        "x": 6.103277777777778,
+        "y": 3.2982333333333336
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Outpost Far 2"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.4146544546211519,
+      "rotationDegrees": 90.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 2.0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "Outpost",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 105.75117366345317
+  },
+  "useDefaultConstraints": true
+}

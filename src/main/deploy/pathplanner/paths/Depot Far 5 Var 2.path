@@ -1,0 +1,75 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 6.570047449584817,
+        "y": 6.934602609727165
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 6.6130842230130495,
+        "y": 4.578339264531435
+      },
+      "isLocked": false,
+      "linkedName": "Depot Far 4"
+    },
+    {
+      "anchor": {
+        "x": 6.537769869513642,
+        "y": 4.793523131672598
+      },
+      "prevControl": {
+        "x": 6.95737841043891,
+        "y": 4.793523131672598
+      },
+      "nextControl": {
+        "x": 6.021216525602321,
+        "y": 4.793523131672598
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.9890510083036785,
+        "y": 5.385
+      },
+      "prevControl": {
+        "x": 5.968813127718469,
+        "y": 4.7208342427837096
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Depot Far 2"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.2947543713572059,
+      "rotationDegrees": -90.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.7,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "Depot",
+  "idealStartingState": {
+    "velocity": 3.0,
+    "rotation": -100.61965527615497
+  },
+  "useDefaultConstraints": true
+}

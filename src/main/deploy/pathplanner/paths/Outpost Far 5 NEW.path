@@ -1,0 +1,93 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 6.677639383155398,
+        "y": 1.070842230130487
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 6.385383827599844,
+        "y": 1.501490841241598
+      },
+      "isLocked": false,
+      "linkedName": "Outpost Far 4"
+    },
+    {
+      "anchor": {
+        "x": 6.042811111111112,
+        "y": 2.271388888888889
+      },
+      "prevControl": {
+        "x": 6.103277777777778,
+        "y": 1.8884333333333334
+      },
+      "nextControl": {
+        "x": 5.989789087186889,
+        "y": 2.6071950404089757
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.042811111111112,
+        "y": 3.3396333333333335
+      },
+      "prevControl": {
+        "x": 5.972266666666667,
+        "y": 2.936522222222221
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Outpost Far 5"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.5973597359735939,
+      "rotationDegrees": 100.0
+    },
+    {
+      "waypointRelativePos": 1.0462046204620492,
+      "rotationDegrees": 90.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 1.0062240663900415,
+      "maxWaypointRelativePos": 1.9347581552305988,
+      "constraints": {
+        "maxVelocity": 1.0,
+        "maxAcceleration": 1.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.0,
+    "rotation": 12.264773727892452
+  },
+  "reversed": false,
+  "folder": "Outpost",
+  "idealStartingState": {
+    "velocity": 1.5,
+    "rotation": 105.75117366345317
+  },
+  "useDefaultConstraints": true
+}

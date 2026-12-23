@@ -1,0 +1,93 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.49401111111111,
+        "y": 1.666722222222222
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 8.413249926653622,
+        "y": 2.5859610377647333
+      },
+      "isLocked": false,
+      "linkedName": "Outpost Aggressive 1"
+    },
+    {
+      "anchor": {
+        "x": 8.421166666666666,
+        "y": 2.936522222222221
+      },
+      "prevControl": {
+        "x": 8.421166666666666,
+        "y": 2.5737222222222216
+      },
+      "nextControl": {
+        "x": 8.421166666666666,
+        "y": 3.88404772987588
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.019033333333335,
+        "y": 2.712
+      },
+      "prevControl": {
+        "x": 8.380855555555556,
+        "y": 3.863677777777778
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Outpost Far 2"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.9570957095709517,
+      "rotationDegrees": 90.0
+    },
+    {
+      "waypointRelativePos": 1.636963696369642,
+      "rotationDegrees": -161.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 0,
+      "maxWaypointRelativePos": 2.0,
+      "constraints": {
+        "maxVelocity": 2.0,
+        "maxAcceleration": 2.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "Outpost",
+  "idealStartingState": {
+    "velocity": 2.0,
+    "rotation": 63.43494882292177
+  },
+  "useDefaultConstraints": true
+}

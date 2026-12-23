@@ -1,0 +1,24 @@
+package org.frogforce503.robot2026.subsystems.intake.pivotIO;
+
+import java.lang.Cloneable;
+import java.lang.Override;
+import org.littletonrobotics.junction.LogTable;
+import org.littletonrobotics.junction.inputs.LoggableInputs;
+
+public class IntakePivotIOInputsAutoLogged extends IntakePivotIO.IntakePivotIOInputs implements LoggableInputs, Cloneable {
+  @Override
+  public void toLog(LogTable table) {
+    table.put("Data", data);
+  }
+
+  @Override
+  public void fromLog(LogTable table) {
+    data = table.get("Data", data);
+  }
+
+  public IntakePivotIOInputsAutoLogged clone() {
+    IntakePivotIOInputsAutoLogged copy = new IntakePivotIOInputsAutoLogged();
+    copy.data = this.data;
+    return copy;
+  }
+}
